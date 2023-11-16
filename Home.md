@@ -1,1 +1,10 @@
+# Heading 1
+## Heading 2
+### Heading 3
+
 Welcome to the Technical-writing-template wiki!
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
