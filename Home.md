@@ -15,9 +15,8 @@ Welcome to the Technical-writing-template wiki!
 
 [Click here](https://i.etsystatic.com/44821805/r/il/c38434/5089775331/il_794xN.5089775331_reb0.jpg)
 
-[narine99@hotmail.com](mailto:narine99@hotmail.com)
 
 ## Heading 2
-Hello
+[narine99@hotmail.com](mailto:narine99@hotmail.com)
 
 ### Heading 3
