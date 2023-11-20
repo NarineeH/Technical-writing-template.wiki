@@ -1,5 +1,5 @@
 # Table of contents
-1. [My topic title] (## Heading-2)
+1. [My topic title](#Heading-1)
 
 # Heading 1
 
